@@ -1,0 +1,10 @@
+<input id="n" placeholder="Name"><input id="a" type="number" placeholder="Age">
+<select id="g"><option>Male</option><option>Female</option></select>
+<button onclick="m()">Find Match</button><p id="r"></p>
+<script>
+function m() {
+  let g = document.getElementById("g").value, a = document.getElementById("a").value || 22;
+  let match = g === "Male" ? ["Priya", Number(a) - 1] : ["Rohan", Number(a) + 1];
+  document.getElementById("r").innerText = "Match: " + match[0] + ", Age " + match[1];
+}
+</script>
